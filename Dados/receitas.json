@@ -1,0 +1,85 @@
+{
+    "receitas": [
+        {
+            "titulo": "Bolo de Chocolate",
+            "tempo_preparo": "45 minutos",
+            "porcoes": 8,
+            "ingredientes": [
+                {
+                    "ingrediente": "Farinha de Trigo",
+                    "quantidade": "2 xícaras"
+                },
+                {
+                    "ingrediente": "Açúcar",
+                    "quantidade": "1 xícara"
+                },
+                {
+                    "ingrediente": "Ovos",
+                    "quantidade": "3 unidades"
+                },
+                {
+                    "ingrediente": "Leite",
+                    "quantidade": "1 xícara"
+                },
+                {
+                    "ingrediente": "Manteiga",
+                    "quantidade": "1/2 xícara"
+                },
+                {
+                    "ingrediente": "Chocolate em pó",
+                    "quantidade": "1 xícara"
+                }
+            ]
+        },
+        {
+            "titulo": "Panqueca de Banana",
+            "tempo_preparo": "15 minutos",
+            "porcoes": 2,
+            "ingredientes": [
+                {
+                    "ingrediente": "Banana",
+                    "quantidade": "2 unidades"
+                },
+                {
+                    "ingrediente": "Ovos",
+                    "quantidade": "2 unidades"
+                },
+                {
+                    "ingrediente": "Aveia",
+                    "quantidade": "3 colheres"
+                },
+                {
+                    "ingrediente": "Canela",
+                    "quantidade": "1 pitada"
+                }
+            ]
+        },
+        {
+            "titulo": "Arroz com Frango",
+            "tempo_preparo": "40 minutos",
+            "porcoes": 4,
+            "ingredientes": [
+                {
+                    "ingrediente": "Arroz",
+                    "quantidade": "2 xícaras"
+                },
+                {
+                    "ingrediente": "Peito de frango",
+                    "quantidade": "500g"
+                },
+                {
+                    "ingrediente": "Cebola",
+                    "quantidade": "1 unidade"
+                },
+                {
+                    "ingrediente": "Alho",
+                    "quantidade": "2 dentes"
+                },
+                {
+                    "ingrediente": "Sal",
+                    "quantidade": "a gosto"
+                }
+            ]
+        }
+    ]
+}
